@@ -113,19 +113,6 @@ See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for full detail.
 | UCI Cervical Cancer (Risk Factors) | https://archive.ics.uci.edu/dataset/383 | clinical features (unpaired) |
 | Genomic | synthetic (this repo) | see `src/genomic_simulation.py` |
 
-## Citation
-
-```bibtex
-@article{benchaabane2026cervical,
-  title   = {Uncertainty-Aware Adaptive Fusion with Graceful Degradation
-             for Trustworthy Cervical Cytology},
-  author  = {Ben Chaabane, Slim and Bushnag, Anas and Oyouni, Atif and
-             Massoudi, Wassim and Abuzneid, Shakour and Aluneizi, Shatha},
-  journal = {Scientific Reports},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT — see [LICENSE](LICENSE). The public datasets retain their own licenses.
