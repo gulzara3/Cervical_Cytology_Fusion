@@ -92,7 +92,7 @@ python scripts/make_figures.py
 The quickest path to an end-to-end run is the notebook, which imports the same
 `src/` modules and works out-of-the-box on Google Colab (L4/T4).
 
-## Reproducibility guarantees
+## Reproducibility
 
 - **Single global seed (42)** across Python, NumPy, PyTorch, and CUDA.
 - **Stratified 70/15/15 split**; exact test indices saved to
