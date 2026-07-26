@@ -1,7 +1,7 @@
 """
 Regenerate all publication figures at 300 DPI from saved predictions:
   ROC curve, confusion matrix, training curves, ablation bars,
-  reliability diagram (Figure 6E), and the uncertainty panels (Figure 6).
+    reliability diagram, and the uncertainty panels.
 
 Usage:
     python scripts/make_figures.py
@@ -13,7 +13,7 @@ from sklearn.metrics import roc_curve, auc, confusion_matrix
 from src.metrics import compute_ece
 
 
-def reliability_diagram(y, probs, out="figures/fig6e_reliability.png", n_bins=15):
+def reliability_diagram(y, probs, out="figures/fig7_reliability.png", n_bins=15):
     conf = probs.max(1)
     correct = (probs.argmax(1) == y).astype(float)
     edges = np.linspace(0, 1, n_bins + 1)
